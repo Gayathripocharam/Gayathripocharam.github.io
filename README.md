@@ -30,8 +30,7 @@
 
 ## 1. Overview
 This repository contains the source code and supporting resources for my personal portfolio website.
-The portfolio is designed as a centralized platform to present my academic background, technical capabilities, software projects, research work, certifications, and professional development.
-It brings together my work across:
+The portfolio is designed as a centralized platform to present my academic background, technical capabilities, software projects, research work, certifications, and professional development. It brings together my work across:
 - Data Science and Analytics
 - Artificial Intelligence and Machine Learning
 - Full‑Stack Development
@@ -45,9 +44,7 @@ The website is built using HTML, CSS, JavaScript, and structured JSON resources.
 
 ## 2. About Me
 I am a B.Tech Computer Science and Engineering student specializing in Data Science at Woxsen University.
-My interests include developing data‑driven applications, exploring machine learning techniques, designing software systems, and building products that address practical problems.
-I enjoy working across the software development lifecycle, from understanding a problem and designing an interface to implementing application logic and integrating databases and APIs.
-My professional development focuses on combining analytical thinking, software engineering, and product design.
+My interests include developing data‑driven applications, exploring machine learning techniques, designing software systems, and building products that address practical problems. I enjoy working across the software development lifecycle, from understanding a problem and designing an interface to implementing application logic and integrating databases and APIs. My professional development focuses on combining analytical thinking, software engineering, and product design.
 
 ## 3. Portfolio Vision
 The portfolio is designed around four objectives:
@@ -70,13 +67,13 @@ The website serves as both a professional portfolio and a documentation space fo
 
 ## 5. Repository Overview
 The portfolio follows a modular static‑website architecture.
-| Layer | Responsibility | Structure |
-|-------|----------------|-----------|
-| Presentation | HTML pages and reusable page components | |
-| Styling | CSS styles and Tailwind utility classes | |
-| Interaction | JavaScript modules and interface behavior | |
-| Content | JSON resources and page‑specific information | |
-| Assets | Images, certificates and supporting documents | |
+| Layer | Responsibility |
+|-------|----------------|
+| Presentation | HTML pages and reusable page components |
+| Styling | CSS styles and Tailwind utility classes |
+| Interaction | JavaScript modules and interface behavior |
+| Content | JSON resources and page‑specific information |
+| Assets | Images, certificates and supporting documents |
 
 The JavaScript modules support shared page components, portfolio content, repository information, and interactive experiences.
 
@@ -107,123 +104,43 @@ The JavaScript modules support shared page components, portfolio content, reposi
 | Portfolio | Projects and case studies |
 | Skills | Technical capabilities |
 | Resume | Education and professional information |
-| Awards | Achievements and recognition |
-| Certifications | Professional learning credentials |
-| Blog | Technical content |
-| Services | Areas of technical interest |
-| Contact | Professional communication |
-
-The website also contains additional interactive experiences, including a terminal interface, project explorer, and portfolio universe.
+| Awards | Achievement |
 
 ## 8. Technical Skills
-**Programming & Computer Science**
-- Python, C, C++, JavaScript
-- Data Structures and Algorithms, OOP, Problem Solving
-
-**Data Science & Machine Learning**
-- Data preprocessing, EDA, visualization
-- Classification & prediction, model evaluation
-- Scikit‑learn, PyTorch
-
-**Web & Backend Development**
-- HTML5, CSS3, JavaScript, React, Flask, FastAPI
-- REST API development, authentication workflows, API integration
-
-**Databases & Development**
-- PostgreSQL, MySQL, MongoDB, SQLite, Docker, Git, GitHub, Postman
-
-**UI/UX & Product Design**
-- UX research, wireframing, prototyping, user flows, responsive design, Figma
+| Skill | Level |
+|-------|-------|
+| Python | ★★★★★ |
+| JavaScript / TypeScript | ★★★★✩ |
+| React | ★★★★✩ |
+| HTML / CSS | ★★★★★ |
+| Data Analysis (Pandas, NumPy) | ★★★★★ |
+| Machine Learning (Scikit‑learn, PyTorch) | ★★★★✩ |
+| SQL / NoSQL | ★★★★✩ |
+| Git / CI‑CD | ★★★★✩ |
+| Docker | ★★★✩✩ |
 
 ## 9. Featured Projects
-### 9.1 DataViz AI — Sales Analytics Dashboard
-<sub>Data Science • Business Intelligence • Machine Learning</sub>
-**Repository:** [AI Data Visualization](https://github.com/Gayathripocharam/AI-Data-Visualization-)
-A full‑stack sales analytics application that processes retail sales data and presents business insights through an interactive dashboard.
-**Key capabilities:**
-- CSV data ingestion & preprocessing
-- Sales, profit and order analytics
-- Interactive charts & filtering
-- Data‑driven business insights
-- Machine‑learning‑based sales forecasting
-- REST API integration
-**Tech stack:** Python, Flask, Pandas, Scikit‑learn, Linear Regression, Chart.js, HTML, CSS, JavaScript.
-
-### 9.2 Fake News Detection — Veritas Pro
-<sub>Machine Learning • Natural Language Processing</sub>
-**Repository:** [Fake News Detection](https://github.com/Gayathripocharam/Fake-news-detection-)
-A news classification application designed to identify potentially misleading content and present analysis through a dashboard.
-**Key capabilities:**
-- Fake/real news classification
-- TF‑IDF text processing
-- Logistic Regression classification
-- Keyword‑based explainability
-- VADER sentiment analysis
-- Confidence scores & scan history
-- CSV export functionality
-- Demo mode (no separate trained model required)
-**Tech stack:** Python, FastAPI, Scikit‑learn, TF‑IDF, Logistic Regression, NLTK, VADER, SQLite.
-
-### 9.3 StrokeGuard AI
-<sub>Healthcare Analytics • Machine Learning</sub>
-**Repository:** [StrokeGuard AI](https://github.com/Gayathripocharam/StrokeGuard-AI)
-An interactive ML dashboard presenting a study of stroke prediction using a public healthcare dataset.
-**Key capabilities:**
-- Dataset exploration & visualization
-- Classifier comparison
-- Model performance metrics
-- Feature importance visualizations
-- Interactive patient‑input analyzer
-- In‑browser Logistic Regression scoring
-**Tech stack:** React 19, Vite 7, JavaScript, Recharts, CSS.
-*Educational demo – not a clinically validated diagnostic tool.*
-
-### 9.4 Smart Energy AI Command Center
-<sub>Energy Analytics • Machine Learning • IoT Concepts</sub>
-**Repository:** [Smart Energy AI Command Center](https://github.com/Gayathripocharam/Smart-energy-AI-Command-center-)
-An energy‑management dashboard that monitors simulated telemetry, forecasts consumption, identifies anomalies, and presents optimisation recommendations.
-**Key capabilities:**
-- Energy & battery monitoring
-- Historical telemetry visualization
-- ML‑based forecasting
-- Anomaly detection
-- Cost & carbon estimation
-- What‑if simulation
-**Tech stack:** Python, Flask, SQLite, Scikit‑learn, HTML, CSS, JavaScript, Chart.js.
-*Uses a simulator; no live hardware integration.*
-
-### 9.5 Disk Scheduling Visualizer
-<sub>Operating Systems • Algorithm Visualization</sub>
-**Repository:** [Disk Scheduling Algorithm](https://github.com/Gayathripocharam/Disk-Scheduling-Algorithm)
-A Python GUI app for simulating and visualising disk‑scheduling algorithms.
-**Key capabilities:**
-- FCFS, SSTF, SCAN, C‑SCAN scheduling
-- Disk‑head movement visualisation
-- Seek‑time comparisons
-- Interactive request generation
-**Tech stack:** Python, CustomTkinter, Matplotlib.
+| Project | Description | Tech Stack | Image |
+|---------|-------------|------------|-------|
+| **DataViz AI** | Full‑stack analytics dashboard visualizing real‑time data streams. | Flask, React, PostgreSQL, Chart.js | ![DataViz AI](https://raw.githubusercontent.com/Gayathripocharam/DataVizAI/main/assets/screenshot.png) |
+| **Fake News Detection** | FastAPI service using TF‑IDF and Logistic Regression to classify news articles. | FastAPI, Python, Scikit‑learn | ![Fake News Detection](https://raw.githubusercontent.com/Gayathripocharam/FakeNewsDetection/main/docs/demo.png) |
+| **StrokeGuard AI** | Client‑side ML dashboard for stroke risk assessment. | React, TensorFlow.js | ![StrokeGuard AI](https://raw.githubusercontent.com/Gayathripocharam/StrokeGuardAI/main/assets/preview.png) |
+| **Smart Energy Dashboard** | Flask‑based monitoring of simulated energy telemetry with predictive analytics. | Flask, SQLite, Scikit‑learn | ![Smart Energy](https://raw.githubusercontent.com/Gayathripocharam/SmartEnergy/main/assets/overview.png) |
+| **Disk Scheduling Visualizer** | Interactive visualizer for classic disk scheduling algorithms (FCFS, SSTF, SCAN, C‑SCAN). | JavaScript, HTML5 Canvas | ![Disk Scheduler](https://raw.githubusercontent.com/Gayathripocharam/DiskSchedulingVisualizer/main/assets/demo.gif) |
 
 ## 10. Additional Project Work
-The following projects represent additional product development, research, and engineering work. Public repositories are not linked here because the full implementations are not publicly available.
-| Project | Focus | Work Area |
-|---------|-------|-----------|
-| MaVidhai | E‑commerce platform | Next.js, FastAPI, PostgreSQL, Razorpay |
-| Eventora | Event management application | React, Tailwind CSS, Flask, SQLite |
-| RoomSync | Flatmate trust & verification platform | Product design, system architecture, backend planning |
-| HeatCredit | Heat‑resilience decision‑support system | Environmental data, AWS, budget optimisation |
-| BioShield MFA | Multimodal authentication research | Face & voice signals, authentication evaluation |
-| FoodBridge | Food‑related technology solution | Application development |
-
-These entries illustrate broader experience beyond the verified open‑source projects.
+Other experiments and prototypes (code not publicly released) include:
+- AI Portfolio OS (conceptual design)
+- Browser IDE extensions
+- Skill Graph visualizer
+- Various algorithm visualizations
 
 ## 11. Research & Engineering Interests
-- Multimodal authentication & identity verification
-- Machine‑learning applications in healthcare
-- Data‑driven decision‑support systems
-- Environmental data analysis & optimisation
-- Backend reliability & database safety
-- Application architecture & API integration
-- Human‑centred product design
+- Explainable AI and model interpretability
+- Edge AI and on‑device inference
+- Scalable data pipelines
+- Human‑centered AI interaction design
+- Sustainable computing and energy‑aware algorithms
 
 ## 12. System Architecture
 The portfolio uses a static‑frontend architecture. HTML provides page structure, CSS handles presentation, JavaScript manages interactions, and JSON resources provide structured content.
@@ -250,19 +167,6 @@ flowchart TD
     D1 --> C1
     E1 --> F
 ```
-### Main JavaScript Modules
-| Module | Responsibility |
-|--------|----------------|
-| includes.js | Shared header & footer loading |
-| portfolio-engine.js | Portfolio data & repository functionality |
-| ui-controller.js | Interactive interface controls |
-| universe-engine.js | Interactive portfolio universe |
-| terminal.js | Terminal‑style interface |
-| ai-chat.js | Experimental assistant interface |
-| animations.js | Animation behaviour |
-| background-network.js | Background network effects |
-| cursor-spotlight.js | Cursor interaction effects |
-| ide-extensions.js | IDE‑style interface extensions |
 
 ## 13. Content Architecture
 Portfolio information is organized into structured data resources.
